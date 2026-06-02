@@ -1,4 +1,5 @@
 venv/
 .DS_Store
 data/raw/
+data/processed/
 fraud-detection/
